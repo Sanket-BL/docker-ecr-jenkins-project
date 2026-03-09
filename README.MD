@@ -100,20 +100,6 @@ Output:
 
 Hello from Docker Node App!
 
----
-
-## 📸 Screenshots
-
-Add screenshots of the following:
-
-* Running application in browser
-* Docker container running
-* Docker images list
-* Jenkins pipeline build
-* Amazon ECR repository
-* GitHub repository
-
----
 
 ## 🎯 Learning Outcomes
 
