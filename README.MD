@@ -111,9 +111,3 @@ Through this project I learned:
 * Integration of GitHub with Jenkins
 * Deploying containerized applications on AWS EC2
 
----
-
-## 👨‍💻 Author
-
-Sanket Survase
-Cloud & DevOps Enthusiast
